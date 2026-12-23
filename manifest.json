@@ -1,0 +1,50 @@
+{
+  "name": "யுவனேஷ் சேவை - தமிழ்நாடு அரசு",
+  "short_name": "யுவனேஷ் சேவை",
+  "description": "தமிழ்நாடு அரசு புகார் மேலாண்மை செயலி",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1a3c6e",
+  "background_color": "#f1f5fb",
+  "lang": "ta",
+  "categories": ["government", "utilities"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "புகார் பதிவு",
+      "short_name": "பதிவு",
+      "description": "புதிய புகார் பதிவு செய்க",
+      "url": "./index.html#complaint",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "நிலை அறிக",
+      "short_name": "நிலை",
+      "description": "புகாரின் நிலை சரிபார்க்க",
+      "url": "./index.html#track",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
